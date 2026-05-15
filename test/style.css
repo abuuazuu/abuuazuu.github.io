@@ -1,0 +1,176 @@
+body{
+    margin: 0;
+    background-color: rgb(242, 240, 237);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navigation */
+
+nav{
+    background-color: rgb(245, 207, 238);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    padding: 20px;
+    color: rgb(157, 111, 147);
+    font-size: large;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav a:hover{
+    color: rgb(245, 158, 229);
+}
+
+/* Headings */
+
+h1{
+    color: rgb(157, 111, 147);
+    font-size: 70px;
+    margin-left: 50px;
+}
+
+h2{
+    color: rgb(157, 111, 147);
+    text-align: center;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Home Page */
+
+.profile-img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    object-fit: cover;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.container p{
+    max-width: 500px;
+    font-size: medium;
+    color: rgb(30, 30, 30);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+    'Lucida Grande', 'Lucida Sans Unicode',
+    Geneva, Verdana, sans-serif;
+}
+
+/* Hobbies Page */
+h3{
+        padding-left: 30px;
+
+}
+section{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding-left: 30px;
+}
+
+section img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    object-fit: cover;
+}
+
+section p{
+    max-width: 300px;
+    font-size: medium;
+    color: rgb(30, 30, 30);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+    'Lucida Grande', 'Lucida Sans Unicode',
+    Geneva, Verdana, sans-serif;
+}
+
+/* Education Page */
+
+.education-container{
+    background-color: rgb(246, 192, 229);
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.box{
+    background-color: #f2f2f2;
+    padding: 30px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* Contact Page */
+
+.contact-container{
+    width: 500px;
+    background-color: rgb(233, 204, 227);
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+input{
+    width: 90%;
+    padding: 12px;
+    border: 2px solid rgb(218, 139, 202);
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+#message{
+      width: 90%;
+    padding: 12px;
+    border: 2px solid rgb(218, 139, 202);
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+#input{
+    color: aliceblue;
+    background-color: rgb(223, 43, 226);
+    padding: 10px 35px;
+    border-radius: 15px;
+    border: none;
+}
+
+a{
+    text-decoration: none;
+
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+i{
+    color: hotpink;
+}
+
+/* Footer */
+
+footer{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 550;
+    background-color: rgb(218, 139, 202);
+    padding: 15px 30px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
